@@ -1,0 +1,399 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
+    grid-template-rows: 0.8fr 5fr 4fr 2fr;
+    height: 180vh;
+}
+
+.stl {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box_1 {
+    background-color: #24385a;
+    grid-column: 1/2;
+    grid-row: 1/2;
+    color: white;
+    font-size: 30px;
+}
+
+.box_2 {
+    background-color: #ff5a5f;
+    grid-column: 2/4;
+    grid-row: 1/2;
+}
+
+.link {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.link a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+.box_3 {
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2AA-Xpdtb2QUzC38ho0gnmWenuV-yf7MrFA&s)center/cover no-repeat;
+    background-color: #2674c2;
+    grid-column: 1/4;
+    grid-row: 2/3;
+}
+
+.box_3 h2 {
+    font-size: 60px;
+    text-align: center;
+    color: white;
+}
+
+.box_3 p {
+    font-size: 30px;
+    text-align: center;
+    color: yellow;
+}
+
+.box_4 {
+    background-color: #2c3e50;
+    grid-column: 1/3;
+    grid-row: 3/4;
+}
+
+.box_4 div {
+    margin: 40px;
+}
+
+.box_4 h2 {
+    font-size: 50px;
+    text-align: center;
+    color: white;
+}
+
+.box_4 p {
+    font-size: 20px;
+    color: whitesmoke;
+}
+
+.box_5 {
+    background: url(https://cdn.prod.website-files.com/61cdc308bda4b01d29c5fc56/63880f13d02631ac30cba250_aesthetic-desk-ideas.jpg)center/cover no-repeat;
+    grid-column: 3/4;
+    grid-row: 3/4;
+}
+
+.box_6 {
+    background-color: #f5c76a;
+    grid-column: 1/3;
+    grid-row: 4/5;
+}
+
+.box_6 h2 {
+    font-size: 50px;
+    text-align: center;
+    color: darkslategray;
+}
+
+.box_6 button {
+    margin-top: 20px;
+    height: 70px;
+    width: 300px;
+    background: #003d66;
+    color: white;
+    cursor: pointer;
+    border-radius: 10px 20px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.box_7 {
+    background-color: #52c4a1;
+    grid-column: 3/4;
+    grid-row: 4/5;
+}
+
+.box_7 div {
+    margin: 50px;
+}
+
+.box_7 h2 {
+    font-size: 50px;
+    text-align: center;
+    color: white;
+}
+
+.box_7 p {
+    font-size: 20px;
+    color: whitesmoke;
+}
+
+@media screen and (min-width:600px) and (max-width:1000px) {
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: 0.5fr 2fr 2fr;
+        grid-template-rows: 1fr 3fr 3fr 2fr 2fr;
+        height: 180vh;
+    }
+
+    .stl {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .box_1 {
+        background-color: #1a2332;
+        grid-column: 1/2;
+        grid-row: 1/2;
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        color: white;
+        font-size: 30px;
+    }
+
+    .box_2 {
+        background-color: #ff5a5f;
+        grid-column: 1/2;
+        grid-row: 2/5;
+    }
+
+    .link {
+        display: list-item;
+        margin: 30PX;
+    }
+
+    .link a {
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+    }
+
+    .box_3 {
+        background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2AA-Xpdtb2QUzC38ho0gnmWenuV-yf7MrFA&s)center/cover no-repeat;
+        background-color: #2674c2;
+        grid-column: 2/4;
+        grid-row: 1/3;
+    }
+
+    .box_3 h2 {
+        font-size: 60px;
+        text-align: center;
+        color: white;
+    }
+
+    .box_3 p {
+        font-size: 30px;
+        text-align: center;
+        color: yellow;
+    }
+
+    .box_4 {
+        background-color: #2c3e50;
+        grid-column: 2/4;
+        grid-row: 3/4;
+    }
+
+    .box_4 div {
+        margin: 40px;
+    }
+
+    .box_4 h2 {
+        font-size: 50px;
+        text-align: center;
+        color: white;
+    }
+
+    .box_4 p {
+        font-size: 20px;
+        color: whitesmoke;
+    }
+
+    .box_5 {
+        background: url(https://cdn.prod.website-files.com/61cdc308bda4b01d29c5fc56/63880f13d02631ac30cba250_aesthetic-desk-ideas.jpg)center/cover no-repeat;
+        grid-column: 3/4;
+        grid-row: 5/6;
+    }
+
+    .box_6 {
+        background-color: #f5c76a;
+        grid-column: 2/4;
+        grid-row: 4/5;
+    }
+
+    .box_6 h2 {
+        font-size: 50px;
+        text-align: center;
+        color: darkslategray;
+    }
+
+    .box_6 button {
+        margin-top: 20px;
+        height: 70px;
+        width: 300px;
+        background: #003d66;
+        color: white;
+        cursor: pointer;
+        border-radius: 10px 20px;
+        font-weight: bold;
+        font-size: 20px;
+    }
+
+    .box_7 {
+        background-color: #52c4a1;
+        grid-column: 1/3;
+        grid-row: 5/6;
+    }
+
+    .box_7 div {
+        margin: 50px;
+    }
+
+    .box_7 h2 {
+        font-size: 50px;
+        text-align: center;
+        color: white;
+    }
+
+    .box_7 p {
+        font-size: 20px;
+        color: whitesmoke;
+
+    }
+}
+
+@media screen and (min-width:0px) and (max-width:600px) {
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr 4fr 4fr 3fr 2fr 2fr;
+    }
+
+    .stl {
+        display: block;
+
+    }
+
+    .box_1 {
+        background-color: #1a2332;
+        grid-column: 1/2;
+        grid-row: 1/7;
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        color: white;
+        text-align: center;
+    }
+
+    .box_2 {
+        background-color: #ff5a5f;
+        grid-column: 1/2;
+        grid-row: 2/7;
+        padding: 0px 100px;
+    }
+
+    .link a {
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+    }
+
+    .box_3 {
+        background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2AA-Xpdtb2QUzC38ho0gnmWenuV-yf7MrFA&s)center/cover no-repeat;
+        background-color: #2674c2;
+        grid-column: 1/2;
+        grid-row: 3/7;
+        padding: 20%;
+    }
+
+    .box_3 h2 {
+        font-size: 20px;
+        text-align: center;
+        color: rgb(255, 47, 0);
+    }
+
+    .box_3 p {
+        font-size: 10px;
+        text-align: center;
+        color: rgb(243, 72, 10);
+    }
+
+    .box_4 {
+        background-color: #2c3e50;
+        grid-column: 1/2;
+        grid-row: 4/7;
+    }
+
+    .box_4 h2 {
+        font-size: 20px;
+        text-align: center;
+        color: white;
+    }
+
+    .box_4 p {
+        font-size: 10px;
+        color: whitesmoke;
+    }
+
+    .box_5 {
+        background: url(https://cdn.prod.website-files.com/61cdc308bda4b01d29c5fc56/63880f13d02631ac30cba250_aesthetic-desk-ideas.jpg)center/cover no-repeat;
+        grid-column: 1/2;
+        grid-row: 5/7;
+        padding: 20%;
+    }
+
+    .box_6 {
+        background-color: #f5c76a;
+        grid-column: 1/2;
+        grid-row: 6/7;
+        padding-top: 10px;
+    }
+
+    .box_6 h2 {
+        font-size: 50px;
+        text-align: center;
+        color: darkslategray;
+    }
+
+    .box_6 button {
+        height: 35px;
+        width: 150px;
+        background: #003d66;
+        color: white;
+        cursor: pointer;
+        border-radius: 10px 20px;
+        font-weight: bold;
+        font-size: 10px;
+    }
+
+    .box_7 {
+        background-color: #52c4a1;
+        grid-column: 1/2;
+        grid-row: 7/7;
+    }
+
+    .box_7 h2 {
+        font-size: 20px;
+        color: white;
+    }
+
+    .box_7 p {
+        font-size: 10px;
+        color: whitesmoke;
+    }
+}
